@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where Hope Grows MEADOW Blooms</title>
+  <style>
+    body {
+      background: #333333; /* Dark gray like T-shirt */
+      color: #FFFFFF; /* White text */
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background-image: url('https://images.unsplash.com/photo-1501854140801-50d1854140801-50d01698950b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80'); /* Meadow with flowers */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 2px solid #FFC107; /* Yellow ribbon border */
+      border-radius: 10px;
+      background: rgba(51, 51, 51, 0.8); /* Semi-transparent dark gray to make text readable */
+    }
+    h1 {
+      color: #FFC107; /* Yellow header */
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .title-part {
+      display: block;
+    }
+    .title-part:first-child {
+      font-size: 20px;
+    }
+    .title-part:last-child {
+      font-size: 28px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .ticket {
+      margin: 20px 0;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.1); /* Light overlay for contrast */
+    }
+    .ticket p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+    .ticket-number {
+      color: #FFC107;
+      font-weight: bold;
+    }
+    .qr-code {
+      width: 100px;
+      height: 100px;
+    }
+    a {
+      color: #FFC107;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <span class="title-part">Where Hope Grows</span>
+      <span class="title-part">MEADOW Blooms</span>
+    </h1>
+    <p>In support of Meadow Lindenmuth <3</p> <!-- Updated second line here -->
+    <div class="ticket">
+      <p><strong>Event:</strong> Meadow Blooms Raffle</p>
+      <p><strong>Date:</strong> Oct 18, 2025</p>
+      <p><strong>Time:</strong> 6:00 PM EDT</p>
+      <p><strong>Location:</strong> Virtual (Zoom)</p>
+      <p><strong>Prize:</strong> For Love</p>
+      <p><strong>Draw Date:</strong> Oct 18, 2025</p>
+      <p><strong>Price:</strong> $20 each</p>
+      <p class="ticket-number">Ticket Number: #00001</p>
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://meadowblooms.org" alt="QR Code" class="qr-code">
+    </div>
+    <p>Buy your ticket: <a href="https://meadowblooms.org">Donate Here</a></p>
+    <p>Where Hope Grows, Meadow Blooms</p>
+  </div>
+</body>
+</html>
